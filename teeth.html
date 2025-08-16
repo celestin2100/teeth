@@ -1,0 +1,289 @@
+<!-- heart.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============  METADATA  ============ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Modern guide on avoiding teeth diseases with foods, habits and science-backed tips.">
+    <meta name="keywords" content="dental health, teeth disease prevention, nutrition for teeth, healthy gums, cavity prevention, oral care">
+    <meta name="author" content="HealthySmile Initiative">
+    <meta name="theme-color" content="#0f172a">
+
+    <title>HealthySmile • Avoiding Teeth Diseases Naturally</title>
+
+    <!-- ============  STYLES  ============ -->
+    <style>
+        :root{
+            --bg:#0f172a;
+            --bgSoft:#1e293b;
+            --accent:#06ffa5;
+            --text:#f8fafc;
+            --textSoft:#cbd5e1;
+            font-size:16px;
+        }
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{
+            font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+            background:var(--bg);
+            color:var(--text);
+            line-height:1.6;
+            scroll-behavior:smooth;
+        }
+        header{
+            padding:1rem 1.2rem;
+            background:var(--bgSoft);
+            position:sticky;
+            top:0;
+            z-index:10;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+        }
+        nav{
+            display:flex;
+            gap:1rem;
+            flex-wrap:wrap;
+        }
+        nav a{
+            text-decoration:none;
+            color:var(--textSoft);
+            font-weight:600;
+            transition:.3s;
+        }
+        nav a:hover{color:var(--accent)}
+        /* mobile nav toggle */
+        #menuToggle{
+            display:none;
+            background:none;
+            border:none;
+            color:var(--text);
+            font-size:1.5rem;
+            cursor:pointer;
+        }
+        main{
+            max-width:900px;
+            margin:2rem auto;
+            padding:0 1rem;
+        }
+        section{margin:2.5rem 0}
+        h1,h2,h3{line-height:1.2;margin-bottom:.7rem;color:var(--accent)}
+        p{margin-bottom:1rem}
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+            gap:1rem;
+            margin-top:1rem;
+        }
+        .card{
+            background:var(--bgSoft);
+            border-radius:.5rem;
+            overflow:hidden;
+            display:flex;
+            flex-direction:column;
+            transition:transform .3s;
+        }
+        .card:hover{transform:translateY(-4px)}
+        .card img{width:100%;height:160px;object-fit:cover}
+        .card-body{padding:.8rem 1rem}
+        .card-body h3{font-size:1.1rem;margin-bottom:.3rem}
+        footer{
+            background:var(--bgSoft);
+            text-align:center;
+            padding:1.5rem;
+            font-size:.85rem;
+            color:var(--textSoft);
+            margin-top:3rem;
+        }
+        /* interactive tooltip */
+        .tooltip{
+            position:relative;
+            cursor:pointer;
+            color:var(--accent);
+            text-decoration:underline dotted;
+        }
+        .tooltip::after{
+            content:attr(data-tip);
+            position:absolute;
+            bottom:120%;
+            left:50%;
+            transform:translateX(-50%);
+            background:#000;
+            color:#fff;
+            padding:.4rem .6rem;
+            border-radius:.3rem;
+            white-space:nowrap;
+            opacity:0;
+            pointer-events:none;
+            transition:.3s;
+            font-size:.75rem;
+        }
+        .tooltip:hover::after{opacity:1}
+
+        /* responsive nav */
+        @media(max-width:600px){
+            nav{flex-direction:column;display:none;width:100%}
+            nav.show{display:flex}
+            #menuToggle{display:block}
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ============  HEADER  ============ -->
+    <header>
+        <h1 style="font-size:1.4rem">HealthySmile</h1>
+        <button id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+        <nav id="nav">
+            <a href="#hero">Home</a>
+            <a href="#foods">Foods</a>
+            <a href="#tips">Daily Tips</a>
+            <a href="#science">Science</a>
+        </nav>
+    </header>
+
+    <!-- ============  MAIN  ============ -->
+    <main>
+
+        <!-- Hero -->
+        <section id="hero">
+            <h1>Prevent Teeth Diseases Naturally</h1>
+            <p>
+                Your mouth is the gateway to overall health. By combining
+                <span class="tooltip" data-tip="nutrient-rich whole foods">smart nutrition</span>,
+                simple habits and evidence-based care, you can stop cavities, gum disease
+                and enamel erosion before they start—without expensive treatments.
+            </p>
+        </section>
+
+        <!-- Foods -->
+        <section id="foods">
+            <h2>Top Foods & Vegetables for Bullet-Proof Teeth</h2>
+            <p>
+                Nutrition influences saliva pH, enamel remineralisation, and bacterial balance.
+                Below are clinically-backed foods that actively fight plaque and inflammation.
+            </p>
+
+            <div class="grid">
+                <!-- 1 -->
+                <div class="card">
+                    <img src="https://i.pinimg.com/1200x/e3/56/2b/e3562b11f03c4d8cec4bc44a5dd89f2a.jpg"
+                         alt="Cheese cubes">
+                    <div class="card-body">
+                        <h3>Cheese & Plain Yoghurt</h3>
+                        <p>Rich in calcium, phosphorus & casein to rebuild enamel and neutralise acids.</p>
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="card">
+                    <img src="https://i.pinimg.com/1200x/5b/2f/69/5b2f6913f4f58e67927d7d7a5965eabb.jpg"
+                         alt="Crisp apples">
+                    <div class="card-body">
+                        <h3>Crisp Apples & Pears</h3>
+                        <p>High-fiber crunch scrubs teeth mechanically while increasing saliva flow.</p>
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/98/2f/6b/982f6b1075b5d1d98c0b115c28570122.jpg"
+                         alt="Carrot sticks">
+                    <div class="card-body">
+                        <h3>Carrots & Celery</h3>
+                        <p>Act like nature’s toothbrush plus provide vitamin A for healthy mucous membranes.</p>
+                    </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/7d/57/97/7d5797b835a1974e14b6cfa8cf93fa09.jpg"
+                         alt="Leafy spinach">
+                    <div class="card-body">
+                        <h3>Spinach & Kale</h3>
+                        <p>Folate and magnesium reduce gum inflammation and help repair periodontal tissues.</p>
+                    </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/a9/37/ad/a937adedf81c7d3837502c3477d21f86.jpg"
+                         alt="Green tea">
+                    <div class="card-body">
+                        <h3>Green Tea (unsweetened)</h3>
+                        <p>Polyphenols suppress <em>Streptococcus mutans</em> and reduce plaque accumulation.</p>
+                    </div>
+                </div>
+
+                <!-- 6 -->
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/df/8d/b1/df8db1c48a302914d6590d21320546df.jpg"
+                         alt="Almonds">
+                    <div class="card-body">
+                        <h3>Almonds & Sesame Seeds</h3>
+                        <p>Deliver calcium, magnesium & healthy fats without fermentable carbs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daily Tips -->
+        <section id="tips">
+            <h2>Evidence-Based Daily Tips</h2>
+            <ul>
+                <li><strong>Wait 30 min after acidic foods</strong> before brushing to avoid enamel erosion.</li>
+                <li><strong>Use xylitol gum</strong> after meals—reduces cariogenic bacteria by 75 % (2 g xylitol × 3).</li>
+                <li><strong>Oil pulling</strong> with 1 tbsp coconut oil for 10 min lowers plaque index after 2 weeks.</li>
+                <li><strong>Hydrate</strong> with fluoridated tap water to remineralise early lesions.</li>
+                <li><strong>Soft-bristle electric brush</strong> + 2 min timer + 45-degree angle along gumline.</li>
+                <li><strong>Floss or interdental brushes</strong> nightly—removes 40 % more plaque than brushing alone.</li>
+                <li><strong>Limit ultra-processed starches</strong> (chips, white bread) that break down into enamel-attacking acids.</li>
+            </ul>
+        </section>
+
+        <!-- Science -->
+        <section id="science">
+            <h2>How Nutrients Work Inside Your Mouth</h2>
+            <p>
+                <strong>Remineralisation window:</strong> After every acidic challenge,
+                saliva tries to restore lost minerals. Calcium, phosphate and fluoride
+                form new hydroxyapatite crystals—if they are present in high enough
+                concentrations. Cheese raises plaque calcium by up to 112 % within 5 min.
+            </p>
+            <p>
+                <strong>Antioxidants &amp; immunity:</strong> Vitamin C and polyphenols
+                reduce inflammatory cytokines, cutting gum bleeding (BOP) by 30 % in trials.
+            </p>
+            <p>
+                <strong>Oral microbiome balance:</strong> Nitrate-rich vegetables (spinach, beetroot)
+                boost oral nitrate-reducing bacteria, which in turn generate nitric oxide,
+                inhibiting acid-producing species.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- ============  FOOTER  ============ -->
+    <footer>
+        &copy; 2025 HealthySmile Initiative | Crafted with ♥ for brighter smiles
+    </footer>
+
+    <!-- ============  INTERACTIVE JS  ============ -->
+    <script>
+        /* mobile nav toggle */
+        const toggle = document.getElementById('menuToggle');
+        const nav    = document.getElementById('nav');
+        toggle.addEventListener('click',()=> nav.classList.toggle('show'));
+
+        /* tiny dark-mode switch just for fun */
+        const isDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if(!isDark){
+            document.documentElement.style.setProperty('--bg','#f8fafc');
+            document.documentElement.style.setProperty('--bgSoft','#e2e8f0');
+            document.documentElement.style.setProperty('--text','#0f172a');
+            document.documentElement.style.setProperty('--textSoft','#334155');
+        }
+    </script>
+</body>
+</html>
